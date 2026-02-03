@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stress Checker - Welnex</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #8360c3, #2ebf91);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 25px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+
+        .question {
+            margin: 25px 0;
+            padding: 20px;
+            background: #f7f9fc;
+            border-radius: 15px;
+            transition: transform 0.2s;
+        }
+
+        .question:hover {
+            transform: scale(1.01);
+        }
+
+        .question p {
+            font-size: 17px;
+            font-weight: bold;
+            color: #34495e;
+            margin-bottom: 15px;
+        }
+
+        .options {
+            display: flex;
+            gap: 25px;
+            padding-left: 10px;
+        }
+
+        .options label {
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button {
+            display: block;
+            margin: 40px auto 10px;
+            padding: 15px 60px;
+            font-size: 18px;
+            background: linear-gradient(to right, #27ae60, #2ecc71);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🧠 Student Well-Being Check</h1>
+
+    <!-- Questions 1 to 20 -->
+    <div class="question">
+        <p>1. Do you feel tired most of the day?</p>
+        <div class="options">
+            <label><input type="radio" name="q1"> Yes</label>
+            <label><input type="radio" name="q1"> Sometimes</label>
+            <label><input type="radio" name="q1"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>2. Do you feel pressure from studies or exams?</p>
+        <div class="options">
+            <label><input type="radio" name="q2"> Yes</label>
+            <label><input type="radio" name="q2"> Sometimes</label>
+            <label><input type="radio" name="q2"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>3. Do you have trouble sleeping?</p>
+        <div class="options">
+            <label><input type="radio" name="q3"> Yes</label>
+            <label><input type="radio" name="q3"> Sometimes</label>
+            <label><input type="radio" name="q3"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>4. Do you feel anxious before exams or assignments?</p>
+        <div class="options">
+            <label><input type="radio" name="q4"> Yes</label>
+            <label><input type="radio" name="q4"> Sometimes</label>
+            <label><input type="radio" name="q4"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>5. Do you have difficulty concentrating on tasks?</p>
+        <div class="options">
+            <label><input type="radio" name="q5"> Yes</label>
+            <label><input type="radio" name="q5"> Sometimes</label>
+            <label><input type="radio" name="q5"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>6. Do you feel irritable or easily frustrated?</p>
+        <div class="options">
+            <label><input type="radio" name="q6"> Yes</label>
+            <label><input type="radio" name="q6"> Sometimes</label>
+            <label><input type="radio" name="q6"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>7. Do you experience headaches or body pain?</p>
+        <div class="options">
+            <label><input type="radio" name="q7"> Yes</label>
+            <label><input type="radio" name="q7"> Sometimes</label>
+            <label><input type="radio" name="q7"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>8. Do you feel overwhelmed by your workload?</p>
+        <div class="options">
+            <label><input type="radio" name="q8"> Yes</label>
+            <label><input type="radio" name="q8"> Sometimes</label>
+            <label><input type="radio" name="q8"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>9. Do you avoid tasks because they feel stressful?</p>
+        <div class="options">
+            <label><input type="radio" name="q9"> Yes</label>
+            <label><input type="radio" name="q9"> Sometimes</label>
+            <label><input type="radio" name="q9"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>10. Do you feel anxious about the future?</p>
+        <div class="options">
+            <label><input type="radio" name="q10"> Yes</label>
+            <label><input type="radio" name="q10"> Sometimes</label>
+            <label><input type="radio" name="q10"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>11. Do you feel lonely or isolated?</p>
+        <div class="options">
+            <label><input type="radio" name="q11"> Yes</label>
+            <label><input type="radio" name="q11"> Sometimes</label>
+            <label><input type="radio" name="q11"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>12. Do you feel your stress affects your relationships?</p>
+        <div class="options">
+            <label><input type="radio" name="q12"> Yes</label>
+            <label><input type="radio" name="q12"> Sometimes</label>
+            <label><input type="radio" name="q12"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>13. Do you feel nervous in social situations?</p>
+        <div class="options">
+            <label><input type="radio" name="q13"> Yes</label>
+            <label><input type="radio" name="q13"> Sometimes</label>
+            <label><input type="radio" name="q13"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>14. Do you feel a lack of motivation for daily tasks?</p>
+        <div class="options">
+            <label><input type="radio" name="q14"> Yes</label>
+            <label><input type="radio" name="q14"> Sometimes</label>
+            <label><input type="radio" name="q14"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>15. Do you feel your workload is unmanageable?</p>
+        <div class="options">
+            <label><input type="radio" name="q15"> Yes</label>
+            <label><input type="radio" name="q15"> Sometimes</label>
+            <label><input type="radio" name="q15"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>16. Do you feel anxious without a specific reason?</p>
+        <div class="options">
+            <label><input type="radio" name="q16"> Yes</label>
+            <label><input type="radio" name="q16"> Sometimes</label>
+            <label><input type="radio" name="q16"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>17. Do you feel you can’t relax even in free time?</p>
+        <div class="options">
+            <label><input type="radio" name="q17"> Yes</label>
+            <label><input type="radio" name="q17"> Sometimes</label>
+            <label><input type="radio" name="q17"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>18. Do you have frequent mood swings?</p>
+        <div class="options">
+            <label><input type="radio" name="q18"> Yes</label>
+            <label><input type="radio" name="q18"> Sometimes</label>
+            <label><input type="radio" name="q18"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>19. Do you feel low energy or fatigue?</p>
+        <div class="options">
+            <label><input type="radio" name="q19"> Yes</label>
+            <label><input type="radio" name="q19"> Sometimes</label>
+            <label><input type="radio" name="q19"> No</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <p>20. Do you feel stressed most days?</p>
+        <div class="options">
+            <label><input type="radio" name="q20"> Yes</label>
+            <label><input type="radio" name="q20"> Sometimes</label>
+            <label><input type="radio" name="q20"> No</label>
+        </div>
+    </div>
+
+    <!-- Button goes to result page -->
+    <a href="result.html">
+        <button>Submit</button>
+    </a>
+
+</div>
+
+</body>
+</html>
